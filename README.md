@@ -1,1 +1,0 @@
-# cs303-travel-blog
