@@ -1,0 +1,209 @@
+[
+  {
+    "_id": "col_japan_2026",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Japan Spring 2026",
+    "description": "Two weeks across Kyoto, Osaka, and Tokyo.",
+    "color": "#E63946",
+    "createdAt": "2026-03-20T10:00:00.000Z",
+    "updatedAt": "2026-04-13T01:05:00.000Z"
+  },
+  {
+    "_id": "col_new_england_hikes",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "New England Day Trips",
+    "description": "Weekend trails and coastal walks around Massachusetts and New Hampshire.",
+    "color": "#2A9D8F",
+    "createdAt": "2026-05-01T14:30:00.000Z",
+    "updatedAt": "2026-05-01T14:30:00.000Z"
+  },
+  {
+    "_id": "col_nordic_summer",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Nordic Summer 2026",
+    "description": "Ring Road stops and Reykjavik architecture.",
+    "color": "#457B9D",
+    "createdAt": "2026-08-10T08:15:00.000Z",
+    "updatedAt": "2026-08-22T19:10:00.000Z"
+  },
+  {
+    "_id": "col_patagonia_trek",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Patagonia W-Trek",
+    "description": "Glacier viewpoints and refugio stays in Torres del Paine.",
+    "color": "#1D3557",
+    "createdAt": "2026-01-18T11:20:00.000Z",
+    "updatedAt": "2026-01-29T19:45:00.000Z"
+  },
+  {
+    "_id": "col_oaxaca_food_tour",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Oaxaca Markets & Mezcal",
+    "description": "Mole tastings, street tlayudas, and pottery villages.",
+    "color": "#F4A261",
+    "createdAt": "2026-02-11T09:15:00.000Z",
+    "updatedAt": "2026-02-19T22:10:00.000Z"
+  },
+  {
+    "_id": "col_amalfi_coast",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Amalfi & Naples",
+    "description": "Path of the Gods hike, lemon groves, and historic pizzerias.",
+    "color": "#E76F51",
+    "createdAt": "2026-05-14T08:00:00.000Z",
+    "updatedAt": "2026-05-24T17:30:00.000Z"
+  },
+  {
+    "_id": "col_scottish_highlands",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Scottish Highlands & Skye",
+    "description": "Castle ruins, misty lochs, and the Quiraing ridge.",
+    "color": "#588157",
+    "createdAt": "2026-06-03T13:10:00.000Z",
+    "updatedAt": "2026-06-15T20:05:00.000Z"
+  },
+  {
+    "_id": "col_pacific_northwest",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Pacific Northwest Road Trip",
+    "description": "Olympic rainforest, Cannon Beach tide pools, and Seattle coffee shops.",
+    "color": "#3A5A40",
+    "createdAt": "2026-06-22T15:40:00.000Z",
+    "updatedAt": "2026-07-04T18:50:00.000Z"
+  },
+  {
+    "_id": "col_montreal_jazz",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Montreal Jazz Weekend",
+    "description": "Outdoor concerts, Mile End bagels, and Old Port walks.",
+    "color": "#9B5DE5",
+    "createdAt": "2026-07-09T12:00:00.000Z",
+    "updatedAt": "2026-07-13T16:25:00.000Z"
+  },
+  {
+    "_id": "col_dolomites_huts",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Dolomites Alta Via 1",
+    "description": "Alpine passes, Seceda ridgelines, and mountain rifugios.",
+    "color": "#00BBF9",
+    "createdAt": "2026-07-28T07:45:00.000Z",
+    "updatedAt": "2026-08-06T21:15:00.000Z"
+  },
+  {
+    "_id": "col_cape_cod_beaches",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Cape Cod & Islands",
+    "description": "Provincetown dunes, bike trails, and ferry trips to Martha's Vineyard.",
+    "color": "#00F5D4",
+    "createdAt": "2026-08-18T10:30:00.000Z",
+    "updatedAt": "2026-08-25T14:10:00.000Z"
+  },
+  {
+    "_id": "col_utah_mighty_five",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Utah National Parks",
+    "description": "Red rock canyons across Zion, Bryce, Arches, and Canyonlands.",
+    "color": "#D62828",
+    "createdAt": "2026-09-05T09:00:00.000Z",
+    "updatedAt": "2026-09-16T23:00:00.000Z"
+  },
+  {
+    "_id": "col_vermont_foliage",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Vermont Autumn Foliage",
+    "description": "Covered bridges, cider mills, and Stowe peak leaf-peeping.",
+    "color": "#F77F00",
+    "createdAt": "2026-10-08T11:15:00.000Z",
+    "updatedAt": "2026-10-12T19:40:00.000Z"
+  },
+  {
+    "_id": "col_seoul_autumn",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Seoul & Gyeongju",
+    "description": "Ginkgo-lined palace grounds, night markets, and Bukhansan trails.",
+    "color": "#FCBF49",
+    "createdAt": "2026-10-20T06:50:00.000Z",
+    "updatedAt": "2026-11-02T15:30:00.000Z"
+  },
+  {
+    "_id": "col_boston_coffee_spots",
+    "authorId": "usr_8f92a1b4c3d5",
+    "name": "Boston Neighborhood Cafes",
+    "description": "Favorite espresso bars and quiet reading spots across the city.",
+    "color": "#6F4E37",
+    "createdAt": "2026-11-05T14:20:00.000Z",
+    "updatedAt": "2026-11-28T10:15:00.000Z"
+  },
+  {
+    "_id": "col_copenhagen_design",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Copenhagen Architecture & Bakeries",
+    "description": "Nordhavn waterfront buildings, Louisiana museum, and cardamom buns.",
+    "color": "#2B2D42",
+    "createdAt": "2026-03-11T09:40:00.000Z",
+    "updatedAt": "2026-03-17T18:00:00.000Z"
+  },
+  {
+    "_id": "col_lisbon_porto",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Portugal Atlantic Coast",
+    "description": "Tram rides in Lisbon, Sintra palaces, and Douro Valley vineyards.",
+    "color": "#EF476F",
+    "createdAt": "2026-04-19T12:10:00.000Z",
+    "updatedAt": "2026-04-29T20:45:00.000Z"
+  },
+  {
+    "_id": "col_banff_icefields",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Canadian Rockies",
+    "description": "Turquoise glacial lakes along the Icefields Parkway.",
+    "color": "#118AB2",
+    "createdAt": "2026-06-14T08:30:00.000Z",
+    "updatedAt": "2026-06-23T21:10:00.000Z"
+  },
+  {
+    "_id": "col_faroe_islands",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Faroe Islands",
+    "description": "Sea cliffs, turf-roofed villages, and puffin colonies on Mykines.",
+    "color": "#06D6A0",
+    "createdAt": "2026-07-15T10:05:00.000Z",
+    "updatedAt": "2026-07-22T17:50:00.000Z"
+  },
+  {
+    "_id": "col_swiss_alps_rail",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Swiss Scenic Trains",
+    "description": "Bernina Express routes, Lauterbrunnen waterfalls, and Zermatt.",
+    "color": "#D90429",
+    "createdAt": "2026-09-02T07:20:00.000Z",
+    "updatedAt": "2026-09-11T19:35:00.000Z"
+  },
+  {
+    "_id": "col_istanbul_bosphorus",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Istanbul & Cappadocia",
+    "description": "Ferry crossings on the Bosphorus, spice bazaars, and sunrise balloons.",
+    "color": "#FF9F1C",
+    "createdAt": "2026-09-24T11:50:00.000Z",
+    "updatedAt": "2026-10-04T22:15:00.000Z"
+  },
+  {
+    "_id": "col_taiwan_island_loop",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "Taiwan East Coast & Night Markets",
+    "description": "Taroko Gorge marble cliffs, Jiufen tea houses, and Tainan street food.",
+    "color": "#8338EC",
+    "createdAt": "2026-10-16T05:30:00.000Z",
+    "updatedAt": "2026-10-28T16:40:00.000Z"
+  },
+  {
+    "_id": "col_new_zealand_south",
+    "authorId": "usr_3e71c9d0a2f8",
+    "name": "New Zealand South Island",
+    "description": "Milford Sound fjords, Mount Cook stargazing, and Queenstown trails.",
+    "color": "#3A86FF",
+    "createdAt": "2026-11-10T09:00:00.000Z",
+    "updatedAt": "2026-11-26T20:30:00.000Z"
+  }
+]

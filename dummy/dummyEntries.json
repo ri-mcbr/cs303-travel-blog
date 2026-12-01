@@ -1,0 +1,93 @@
+[
+  {
+    "_id": "ent_1001a9b8c7d6",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_kyoto_fushimi",
+    "placeName": "Fushimi Inari Taisha",
+    "coordinates": {
+      "lat": 34.9671,
+      "lng": 135.7727
+    },
+    "visitDate": "2026-04-10T07:15:00.000Z",
+    "description": "Arrived right after sunrise to walk through the lower torii gates before the tour buses arrived. The light filtering through the cedar trees near the halfway shrine was unreal.",
+    "photos": [
+      {
+        "photoId": "pho_991a",
+        "storageKey": "usr_8f92a1b4c3d5/ent_1001a9b8c7d6/torii_morning.jpg",
+        "order": 0,
+        "caption": "Empty vermilion gates at 7:30 AM"
+      },
+      {
+        "photoId": "pho_992b",
+        "storageKey": "usr_8f92a1b4c3d5/ent_1001a9b8c7d6/kyoto_overlook.jpg",
+        "order": 1,
+        "caption": "View over southern Kyoto from Yotsutsuji intersection"
+      }
+    ],
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-10T18:20:00.000Z",
+    "updatedAt": "2026-04-10T18:20:00.000Z"
+  },
+  {
+    "_id": "ent_1002e5f4a3b2",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_kyoto_fushimi",
+    "placeName": "Fushimi Inari Taisha",
+    "coordinates": {
+      "lat": 34.9671,
+      "lng": 135.7727
+    },
+    "visitDate": "2026-04-12T20:30:00.000Z",
+    "description": "Came back at night for a completely different atmosphere. Lanterns lit the stone steps and wild boars were rustling in the bamboo just off the path.",
+    "photos": [
+      {
+        "photoId": "pho_993c",
+        "storageKey": "usr_8f92a1b4c3d5/ent_1002e5f4a3b2/night_lanterns.jpg",
+        "order": 0,
+        "caption": "Lantern-lit shrine entrance after dark"
+      }
+    ],
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-13T01:05:00.000Z",
+    "updatedAt": "2026-04-13T01:05:00.000Z"
+  },
+  {
+    "_id": "ent_1003c1d2e3f4",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_public_garden",
+    "placeName": "Boston Public Garden",
+    "coordinates": {
+      "lat": 42.3541,
+      "lng": -71.0704
+    },
+    "visitDate": null,
+    "description": "Quick afternoon walk around the lagoon. Unfiled entry to test 'View all' vs active date/collection filters.",
+    "photos": [],
+    "collectionId": null,
+    "createdAt": "2026-05-18T16:00:00.000Z",
+    "updatedAt": "2026-05-18T16:00:00.000Z"
+  },
+  {
+    "_id": "ent_2001d4c3b2a1",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_hallgrimskirkja",
+    "placeName": "Hallgrimskirkja",
+    "coordinates": {
+      "lat": 64.1417,
+      "lng": -21.9266
+    },
+    "visitDate": "2026-08-22T13:45:00.000Z",
+    "description": "Took the elevator up to the clock tower for a 360-degree view of the colorful roofs and Faxaflói bay.",
+    "photos": [
+      {
+        "photoId": "pho_410x",
+        "storageKey": "usr_3e71c9d0a2f8/ent_2001d4c3b2a1/rooftops.jpg",
+        "order": 0,
+        "caption": "Reykjavik rooftops looking toward the harbor"
+      }
+    ],
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-22T19:10:00.000Z",
+    "updatedAt": "2026-08-22T19:10:00.000Z"
+  }
+]

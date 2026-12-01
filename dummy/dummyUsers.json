@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "usr_8f92a1b4c3d5",
+    "username": "elena_roams",
+    "email": "elena@example.com",
+    "passwordHash": "$argon2id$v=19$m=65536,t=3,p=4$c29tZXNhbHR2YWx1ZQ$RdescudvJCsgt3ub+b+dWRWJTmaaJObG",
+    "googleId": null,
+    "createdAt": "2026-01-15T09:30:00.000Z"
+  },
+  {
+    "_id": "usr_3e71c9d0a2f8",
+    "username": "marcus_travels",
+    "email": "marcus.g@example.com",
+    "passwordHash": null,
+    "googleId": "109876543210987654321",
+    "createdAt": "2026-02-02T14:12:45.000Z"
+  }
+]
