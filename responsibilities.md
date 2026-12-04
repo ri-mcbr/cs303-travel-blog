@@ -20,7 +20,7 @@
 - Handle photo upload, storage, and cleanup. Give `Person 1` the storage references needed for the photo delivery route. Use the signed-in user to authorize entry requests. Integrate the location picker from `Person 3` and the collection picker from `Person 1`.
 - Verify that entries survive a refresh, optional fields can be left blank, photos keep their order, and edits and deletions update the saved record.
 
-## `Person 3` — Map and location browsing
+## `Person 3` — TravelMap and location browsing
 
 - Build the Home map and its location search using Google Maps. Own the map setup and the reusable location picker for the entry editor. Return the selected location ID, display name, and coordinates to the editor.
 - Build the marker feed using `Person 2`’s entry model and `Person 1`’s session middleware. Group the signed-in user’s matching entries by location. Support filtering by collection and visit date.

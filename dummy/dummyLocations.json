@@ -1,0 +1,12 @@
+[
+  {
+    "_id": "loc_kyoto_fushimi",
+    "placeName": "Fushimi Inari Taisha",
+    "coordinates": { "lat": 34.9671, "lng": 135.7727 }
+  },
+  {
+    "_id": "loc_boston_public_garden",
+    "placeName": "Boston Public Garden",
+    "coordinates": { "lat": 42.3541, "lng": -71.0704 }
+  }
+]

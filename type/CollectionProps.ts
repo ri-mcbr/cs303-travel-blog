@@ -1,3 +1,4 @@
+// written by Chasen
 export type CollectionProps = {
     _id: string;
     authorId: string;

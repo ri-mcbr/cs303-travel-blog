@@ -53,7 +53,7 @@ Use Node.js with Express to serve the Home, Account, and Entries pages and expos
 
 Use a shared location ID to group entries for the same place. The map can show one pin at that location and list the matching entry previews in its popup. Store photo files in private object storage and keep their references in MongoDB. Use a persistent session store so a server restart does not end every login session.
 
-### Map provider
+### TravelMap provider
 
 Use Google Maps JavaScript API for the first release. Enable it in a billing-enabled Google Cloud project and configure a map ID for advanced markers. Restrict the browser key to approved website origins and required APIs, and use separate keys for development and production. Apple MapKit JS is an alternative if the team has Apple Developer access and can configure a Maps token. Keep the entry data independent of the selected provider.
 
@@ -81,7 +81,7 @@ Use Google Maps JavaScript API for the first release. Enable it in a billing-ena
 
 View all clears the collection filter so unfiled entries appear too. Entries without a visit date appear during normal browsing and are excluded when a visit date filter is active.
 
-### Map data loading
+### TravelMap data loading
 
 Return the entry ID, place name, coordinates, and visit timestamp in the marker response. Fetch the description and photo gallery when an entry is selected. If the map service fails to load, keep the chronological list and entry pages usable.
 
