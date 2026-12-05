@@ -1,19 +1,20 @@
 // written by Chasen
+"use client";
 
 import type { EntryProps, EntryPropsFull } from "@/type/EntryProps";
+import type { LocationProps } from "@/type/LocationProps";
 import dynamic from "next/dynamic";
 
-import getAllLocations from "@/lib/getAllLocations";
 
 const TravelMapClient = dynamic(() => import("././TravelMap"), {
     ssr: false,
 });
 
-export default async function MapClient({ inputEntries }: { inputEntries: EntryProps[] }) {
+export default function MapClient({ inputEntries, inputLocations }: { inputEntries: EntryProps[], inputLocations: LocationProps[] }) {
 
     // add location names, coordinates to props
     const entries: EntryPropsFull[] = [];
-    const locations = await getAllLocations();
+    const locations = inputLocations;
 
     // update fields for each input entry
     for (const inputEntry of inputEntries) {

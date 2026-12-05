@@ -1,9 +1,8 @@
 // written by Chasen
 
-"use client";
-
 import getAllCollections from "@/lib/getAllCollections";
 import getAllEntries from "@/lib/getAllEntries";
+import getAllLocations from "@/lib/getAllLocations";
 import CollectionsVisibilityList from "@/components/CollectionsVisibilityList";
 import MapClient from "@/components/MapClient";
 
@@ -14,6 +13,7 @@ export default async function MapPage() {
 
     const inputCollections = await getAllCollections();
     const inputEntries = await getAllEntries();
+    const inputLocations = await getAllLocations();
 
     return (
         <div className="flex flex-1 bg-taupe-200">
@@ -27,7 +27,7 @@ export default async function MapPage() {
                 </div>
             </div>
             <div className="flex flex-col flex-1 w-auto bg-rose-500">
-                <MapClient inputEntries={inputEntries}/>
+                <MapClient inputEntries={inputEntries} inputLocations={inputLocations}/>
             </div>
         </div>
     )

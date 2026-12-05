@@ -1,4 +1,4 @@
-import { MongoClient } from "mongodb";
+import { MongoClient, Collection } from "mongodb";
 
 const MONGO_URI = process.env.MONGO_URI as string;
 
@@ -19,3 +19,13 @@ function connect(): MongoClient {
 const mongoClient = connect();
 
 export default mongoClient;
+// added by Teague
+export const ENTRIES_COLLECTION = "entries";
+export const LOCATIONS_COLLECTION = "locations";
+export const PHOTOS_COLLECTION = "photos";
+export const COLLECTIONS_COLLECTION = "collections";
+
+// uses the database in MONGO_URI
+export async function getCollection(collectionName: string): Promise<Collection> {
+    return mongoClient.db().collection(collectionName);
+}

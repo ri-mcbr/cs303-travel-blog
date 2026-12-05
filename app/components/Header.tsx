@@ -41,6 +41,10 @@ export default function Header() {
                             <StyledNavLink as={Link} href="/dashboard">
                                 Dashboard
                             </StyledNavLink>
+                            {/* Added by Teague */}
+                            <StyledNavLink as={Link} href="/entries">
+                                Entries
+                            </StyledNavLink>
                             <StyledUserName>
                                 {session.user.name}
                             </StyledUserName>

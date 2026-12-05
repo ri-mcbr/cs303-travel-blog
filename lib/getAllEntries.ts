@@ -1,42 +1,31 @@
-import dummyEntries from "@/dummy/dummyEntries.json";
-// import getCollection, { POSTS_COLLECTION } from "@/db";
-// import { getRedisClient } from "@/redis";
+"use server";
+// test-data by Chasen, database version by Teague;
+// returns every entry written by the signed in user with newest first
+import { getCollection, ENTRIES_COLLECTION } from "@/db";
+import getUserId from "@/lib/getUserId";
 import type { EntryProps } from "@/type/EntryProps";
 
-// const CACHE_KEY = "all_posts";
+export default async function getAllEntries(): Promise<EntryProps[]> {
+    const userId = await getUserId();
+    if (!userId) {
+        return [];
+    }
 
-export default async function getAllPosts(): Promise<EntryProps[]> {
+    const entriesCollection = await getCollection(ENTRIES_COLLECTION);
+    const data = await entriesCollection.find({ authorId: userId }).toArray();
 
-    const entries = await dummyEntries;
+    // turn database documents into EntryProps
+    const entries: EntryProps[] = data.map((e) => ({
+        _id: e._id.toHexString(),
+        authorId: e.authorId,
+        locationId: e.locationId,
+        visitDate: e.visitDate,
+        description: e.description,
+        photos: e.photos,
+        collectionId: e.collectionId,
+        createdAt: e.createdAt,
+        updatedAt: e.updatedAt,
+    }));
 
-    // const redis = await getRedisClient();
-    // const cached = await redis.get(CACHE_KEY);
-    //
-    // if (cached) {
-    //     console.log("Cache Hit");
-    //     return JSON.parse(cached);
-    // }
-    //
-    // console.log("Cache Miss");
-    //
-    // const postsCollection = await getCollection("POSTS_COLLECTION");
-    // const data = await postsCollection.find().toArray();
-    //
-    // const posts: PostProps[] = data.map((p) => ({
-    //     id: p._id.toHexString(),
-    //     title: p.title,
-    //     content: p.content,
-    //     upvotes: p.upvotes,
-    //     downvotes: p.downvotes,
-    // }));
-    //
-    // const reversed = posts.reverse();
-    //
-    // await redis.set(CACHE_KEY, JSON.stringify(reversed), {
-    //     EX: 60,
-    // });
-    //
-    // return reversed;
-
-    return entries;
+    return entries.reverse();
 }
