@@ -1,20 +1,9 @@
 // written by Chasen
 
-"use client"
+import type { CollectionStateProps } from "@/type/CollectionProps";
+import type { CollectionPanelProps } from "@/type/MapProps.ts";
 
-import { useState } from "react";
-import type { CollectionProps, CollectionStateProps } from "@/type/CollectionProps";
-
-export default function CollectionsVisibilityList({ inputCollections, }: { inputCollections: CollectionProps[]; }) {
-
-    // initialize collections with visibilities set to true
-    const [collections, setCollections] = useState<CollectionStateProps[]>(() =>
-        // TODO: replace dummyCollections with actual data
-        inputCollections.map((collection: CollectionProps) => ({
-            ...collection,
-            isVisible: true,
-        }))
-    );
+export default function CollectionsVisibilityList({ collections, setCollections }: CollectionPanelProps) {
 
     // handler to toggle a single collection visibility
     const toggleCollection = (id: string) => {
@@ -34,13 +23,13 @@ export default function CollectionsVisibilityList({ inputCollections, }: { input
 
     //check if all or no collections are visible
     const noneVisible = collections.every((c) => !c.isVisible);
-    const allVisible = collections.every((c) => c.isVisible);
-
-    // get list of visible collections
-    const getVisibleCollectionIds = new Set<string>(
-        collections.filter((c) => c.isVisible).map((c) => c._id)
-    );
-    const getVisibleCollections = collections.every((c) => c.isVisible);
+    // const allVisible = collections.every((c) => c.isVisible);
+    //
+    // // get list of visible collections
+    // const getVisibleCollectionIds = new Set<string>(
+    //     collections.filter((c) => c.isVisible).map((c) => c._id)
+    // );
+    // const getVisibleCollections = collections.every((c) => c.isVisible);
 
     return (
         <>
@@ -60,7 +49,8 @@ export default function CollectionsVisibilityList({ inputCollections, }: { input
                             type="checkbox"
                             checked={collection.isVisible}
                             onChange={() => toggleCollection(collection._id)}
-                            className="h-4 w-4 appearance-none rounded shadow border border-neutral-500 checked:bg-sky-500 checked:border-none my-auto"
+                            style={{ accentColor: collection.color }}
+                            className="h-4 w-4 rounded shadow border border-neutral-500 checked:bg-sky-500 checked:border-none my-auto"
                         />
                         <p className="text-neutral-900 text-base font-normal truncate">{collection.name}</p>
                     </label>

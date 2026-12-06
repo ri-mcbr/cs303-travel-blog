@@ -42,3 +42,6 @@ next-env.d.ts
 
 # ide
 .idea/
+
+# backup
+.next.backup.1796407976/

@@ -2,11 +2,113 @@
   {
     "_id": "loc_kyoto_fushimi",
     "placeName": "Fushimi Inari Taisha",
-    "coordinates": { "lat": 34.9671, "lng": 135.7727 }
+    "coordinates": {
+      "lat": 34.9671,
+      "lng": 135.7727
+    }
+  },
+  {
+    "_id": "loc_kyoto_arashiyama",
+    "placeName": "Arashiyama Bamboo Grove",
+    "coordinates": {
+      "lat": 35.0176,
+      "lng": 135.6731
+    }
+  },
+  {
+    "_id": "loc_osaka_dotonbori",
+    "placeName": "Dōtonbori",
+    "coordinates": {
+      "lat": 34.6688,
+      "lng": 135.5013
+    }
   },
   {
     "_id": "loc_boston_public_garden",
     "placeName": "Boston Public Garden",
-    "coordinates": { "lat": 42.3541, "lng": -71.0704 }
+    "coordinates": {
+      "lat": 42.3541,
+      "lng": -71.0704
+    }
+  },
+  {
+    "_id": "loc_concord_walden_pond",
+    "placeName": "Walden Pond",
+    "coordinates": {
+      "lat": 42.4378,
+      "lng": -71.3356
+    }
+  },
+  {
+    "_id": "loc_nh_mount_monadnock",
+    "placeName": "Mount Monadnock",
+    "coordinates": {
+      "lat": 42.8614,
+      "lng": -72.1081
+    }
+  },
+  {
+    "_id": "loc_reykjavik_hallgrimskirkja",
+    "placeName": "Hallgrímskirkja",
+    "coordinates": {
+      "lat": 64.1417,
+      "lng": -21.9266
+    }
+  },
+  {
+    "_id": "loc_reykjavik_harpa",
+    "placeName": "Harpa Concert Hall",
+    "coordinates": {
+      "lat": 64.1503,
+      "lng": -21.9327
+    }
+  },
+  {
+    "_id": "loc_iceland_gullfoss",
+    "placeName": "Gullfoss",
+    "coordinates": {
+      "lat": 64.3275,
+      "lng": -20.1218
+    }
+  },
+  {
+    "_id": "loc_oaxaca_mercado_benito_juarez",
+    "placeName": "Mercado Benito Juárez",
+    "coordinates": {
+      "lat": 17.0589,
+      "lng": -96.7263
+    }
+  },
+  {
+    "_id": "loc_oaxaca_santo_domingo",
+    "placeName": "Templo de Santo Domingo de Guzmán",
+    "coordinates": {
+      "lat": 17.0656,
+      "lng": -96.7231
+    }
+  },
+  {
+    "_id": "loc_oaxaca_monte_alban",
+    "placeName": "Monte Albán",
+    "coordinates": {
+      "lat": 17.0463,
+      "lng": -96.7681
+    }
+  },
+  {
+    "_id": "loc_boston_copley_square",
+    "placeName": "Copley Square",
+    "coordinates": {
+      "lat": 42.3487,
+      "lng": -71.0773
+    }
+  },
+  {
+    "_id": "loc_cambridge_harvard_square",
+    "placeName": "Harvard Square",
+    "coordinates": {
+      "lat": 42.3667,
+      "lng": -71.1167
+    }
   }
 ]

@@ -42,14 +42,326 @@
     "updatedAt": "2026-04-13T01:05:00.000Z"
   },
   {
-    "_id": "ent_1003c1d2e3f4",
+    "_id": "ent_mock_0004",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_kyoto_fushimi",
+    "visitDate": "2026-04-13T00:15:00.000Z",
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-13T04:15:00.000Z",
+    "updatedAt": "2026-04-13T04:15:00.000Z",
+    "description": "Followed the smaller trail past the stone fox statues.",
+    "photos": [
+      {
+        "photoId": "pho_mock_0004_0",
+        "storageKey": "usr_8f92a1b4c3d5/ent_mock_0004/visit_1.jpg",
+        "order": 0,
+        "caption": null
+      },
+      {
+        "photoId": "pho_mock_0004_1",
+        "storageKey": "usr_8f92a1b4c3d5/ent_mock_0004/visit_2.jpg",
+        "order": 1,
+        "caption": "Another view from the same visit"
+      }
+    ]
+  },
+  {
+    "_id": "ent_fixture_0004",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_kyoto_arashiyama",
+    "visitDate": "2026-04-14T00:20:00.000Z",
+    "description": "Walked through the bamboo grove before heading down to the river.",
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-14T02:20:00.000Z",
+    "updatedAt": "2026-04-14T03:20:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0005",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_kyoto_arashiyama",
+    "visitDate": "2026-04-15T06:00:00.000Z",
+    "description": "Came back after the rain and took the longer path alongside the river.",
+    "photos": [],
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-15T08:00:00.000Z",
+    "updatedAt": "2026-04-15T09:00:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0006",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_osaka_dotonbori",
+    "visitDate": "2026-04-16T11:05:00.000Z",
+    "description": "Shared takoyaki by the canal just as the signs turned on.",
+    "collectionId": "col_japan_2026",
+    "createdAt": "2026-04-16T13:05:00.000Z",
+    "updatedAt": "2026-04-16T14:05:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0007",
     "authorId": "usr_8f92a1b4c3d5",
     "locationId": "loc_boston_public_garden",
     "visitDate": null,
-    "description": "Quick afternoon walk around the lagoon. Unfiled entry to test 'View all' vs active date/collection filters.",
+    "description": "Walked a slow loop around the lagoon before lunch.",
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-05-18T17:00:00.000Z",
+    "updatedAt": "2026-05-18T18:00:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0008",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_public_garden",
+    "visitDate": "2026-05-24T17:40:00.000Z",
+    "description": "Met up for a walk across the footbridge and along the garden paths.",
+    "photos": [
+      {
+        "photoId": "pho_fixture_0008",
+        "storageKey": "usr_8f92a1b4c3d5/ent_fixture_0008/visit.jpg",
+        "order": 0,
+        "caption": null
+      }
+    ],
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-05-24T19:40:00.000Z",
+    "updatedAt": "2026-05-24T20:40:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0009",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_concord_walden_pond",
+    "visitDate": "2026-05-30T13:20:00.000Z",
+    "description": "Took the trail around the pond and stopped at the cabin site.",
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-05-30T15:20:00.000Z",
+    "updatedAt": "2026-05-30T16:20:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0010",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_concord_walden_pond",
+    "visitDate": "2026-06-07T15:00:00.000Z",
+    "description": "Came back with a picnic and spent the afternoon by the shore.",
     "photos": [],
-    "collectionId": null,
-    "createdAt": "2026-05-18T16:00:00.000Z",
-    "updatedAt": "2026-05-18T16:00:00.000Z"
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-06-07T17:00:00.000Z",
+    "updatedAt": "2026-06-07T18:00:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0011",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_concord_walden_pond",
+    "visitDate": "2026-06-13T12:15:00.000Z",
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-06-13T14:15:00.000Z",
+    "updatedAt": "2026-06-13T15:15:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0012",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_nh_mount_monadnock",
+    "visitDate": "2026-06-20T14:30:00.000Z",
+    "description": "Reached the summit after a rocky stretch and stayed for lunch.",
+    "collectionId": "col_new_england_hikes",
+    "createdAt": "2026-06-20T16:30:00.000Z",
+    "updatedAt": "2026-06-20T17:30:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0013",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_hallgrimskirkja",
+    "visitDate": "2026-08-22T13:45:00.000Z",
+    "description": "Took the elevator up the tower for a view across the city roofs.",
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-22T15:45:00.000Z",
+    "updatedAt": "2026-08-22T16:45:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0014",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_hallgrimskirkja",
+    "visitDate": null,
+    "description": "Returned for a walk around the square in softer afternoon light.",
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-24T17:40:00.000Z",
+    "updatedAt": "2026-08-24T18:40:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0015",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_hallgrimskirkja",
+    "visitDate": "2026-08-26T09:10:00.000Z",
+    "description": "Met up outside the church before walking toward the harbor.",
+    "photos": [],
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-26T11:10:00.000Z",
+    "updatedAt": "2026-08-26T12:10:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0016",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_harpa",
+    "visitDate": "2026-08-23T14:00:00.000Z",
+    "description": "Watched boats come into the harbor through the patterned glass.",
+    "photos": [
+      {
+        "photoId": "pho_fixture_0016",
+        "storageKey": "usr_3e71c9d0a2f8/ent_fixture_0016/visit.jpg",
+        "order": 0,
+        "caption": null
+      }
+    ],
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-23T16:00:00.000Z",
+    "updatedAt": "2026-08-23T17:00:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0017",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_reykjavik_harpa",
+    "visitDate": "2026-08-27T19:30:00.000Z",
+    "description": "Came back after dinner to see the building lit up.",
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-27T21:30:00.000Z",
+    "updatedAt": "2026-08-27T22:30:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0018",
+    "authorId": "usr_3e71c9d0a2f8",
+    "locationId": "loc_iceland_gullfoss",
+    "visitDate": "2026-08-25T14:10:00.000Z",
+    "description": "Stopped at the upper overlook while mist drifted over the lower path.",
+    "collectionId": "col_nordic_summer",
+    "createdAt": "2026-08-25T16:10:00.000Z",
+    "updatedAt": "2026-08-25T17:10:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0019",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_mercado_benito_juarez",
+    "visitDate": "2026-02-13T16:40:00.000Z",
+    "description": "Bought chocolate and tried a cup of tejate while walking through the market.",
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-13T18:40:00.000Z",
+    "updatedAt": "2026-02-13T19:40:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0020",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_mercado_benito_juarez",
+    "visitDate": "2026-02-15T18:10:00.000Z",
+    "description": "Went back for dried chiles and asked the vendor what to use for mole.",
+    "photos": [],
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-15T20:10:00.000Z",
+    "updatedAt": "2026-02-15T21:10:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0021",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_mercado_benito_juarez",
+    "visitDate": null,
+    "description": "Picked up snacks for the road and jotted down a few stall names.",
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-18T19:15:00.000Z",
+    "updatedAt": "2026-02-18T20:15:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0022",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_santo_domingo",
+    "visitDate": "2026-02-14T17:00:00.000Z",
+    "description": "Stopped in the plaza between a market visit and dinner.",
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-14T19:00:00.000Z",
+    "updatedAt": "2026-02-14T20:00:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0023",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_santo_domingo",
+    "visitDate": "2026-02-17T23:25:00.000Z",
+    "description": "Returned after a tasting to sit in the square at dusk.",
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-18T01:25:00.000Z",
+    "updatedAt": "2026-02-18T02:25:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0024",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_oaxaca_monte_alban",
+    "visitDate": "2026-02-16T15:40:00.000Z",
+    "description": "Walked across the main plaza and took in the views over Oaxaca.",
+    "photos": [
+      {
+        "photoId": "pho_fixture_0024",
+        "storageKey": "usr_8f92a1b4c3d5/ent_fixture_0024/visit.jpg",
+        "order": 0,
+        "caption": null
+      }
+    ],
+    "collectionId": "col_oaxaca_food_tour",
+    "createdAt": "2026-02-16T17:40:00.000Z",
+    "updatedAt": "2026-02-16T18:40:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0025",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_public_garden",
+    "visitDate": "2026-11-09T15:30:00.000Z",
+    "description": "Took my coffee from a nearby café to a bench beside the lagoon.",
+    "photos": [],
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-09T17:30:00.000Z",
+    "updatedAt": "2026-11-09T18:30:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0026",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_copley_square",
+    "visitDate": "2026-11-12T14:20:00.000Z",
+    "description": "Grabbed espresso near the square and read a chapter before heading home.",
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-12T16:20:00.000Z",
+    "updatedAt": "2026-11-12T17:20:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0027",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_copley_square",
+    "visitDate": "2026-11-14T16:20:00.000Z",
+    "description": "Tried a second café on the way to the library.",
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-14T18:20:00.000Z",
+    "updatedAt": "2026-11-14T19:20:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0028",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_boston_copley_square",
+    "visitDate": null,
+    "description": "Met a friend for coffee and walked through the square afterward.",
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-19T17:40:00.000Z",
+    "updatedAt": "2026-11-19T18:40:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0029",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_cambridge_harvard_square",
+    "visitDate": "2026-11-22T16:50:00.000Z",
+    "description": "Found a quiet window seat near the square and worked through a few notes.",
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-22T18:50:00.000Z",
+    "updatedAt": "2026-11-22T19:50:00.000Z"
+  },
+  {
+    "_id": "ent_fixture_0030",
+    "authorId": "usr_8f92a1b4c3d5",
+    "locationId": "loc_cambridge_harvard_square",
+    "visitDate": "2026-11-28T15:15:00.000Z",
+    "description": "Stopped for a cappuccino before browsing the bookstores.",
+    "photos": [],
+    "collectionId": "col_boston_coffee_spots",
+    "createdAt": "2026-11-28T17:15:00.000Z",
+    "updatedAt": "2026-11-28T18:15:00.000Z"
   }
 ]

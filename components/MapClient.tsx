@@ -1,20 +1,20 @@
 // written by Chasen
-"use client";
+// leaflet documentation: https://leafletjs.com/index.html
 
-import type { EntryProps, EntryPropsFull } from "@/type/EntryProps";
-import type { LocationProps } from "@/type/LocationProps";
+"use client"
+
+import type { EntryPropsFull } from "@/type/EntryProps";
+import type { MapClientProps } from "@/type/MapProps";
 import dynamic from "next/dynamic";
-
 
 const TravelMapClient = dynamic(() => import("././TravelMap"), {
     ssr: false,
 });
 
-export default function MapClient({ inputEntries, inputLocations }: { inputEntries: EntryProps[], inputLocations: LocationProps[] }) {
+export default function MapClient({ inputEntries, locations, collections }: MapClientProps) {
 
     // add location names, coordinates to props
     const entries: EntryPropsFull[] = [];
-    const locations = inputLocations;
 
     // update fields for each input entry
     for (const inputEntry of inputEntries) {
@@ -35,5 +35,5 @@ export default function MapClient({ inputEntries, inputLocations }: { inputEntri
         })
     }
 
-    return (<TravelMapClient entries={entries}/>);
+    return (<TravelMapClient entries={entries} collections={collections}/>);
 }
