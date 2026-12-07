@@ -68,12 +68,10 @@ export default async function EntriesPage({ searchParams }: { searchParams: Prom
     return (
         <StyledEntriesPage>
             <h1>My Entries</h1>
-
-            {/* **& BEGIN: Collection management */}
-            <h2>My Collections</h2>
+            {/* Riley: collection management */}
+            <h2>Collections</h2>
             <CollectionManager collections={collections} />
-            {/* **& END: Collection management */}
-
+            {/**/}
             <h2>My Posts</h2>
             <EntrySearchForm search={search} date={date}/>
             <EntriesList entries={shownEntries} collections={collections}/>

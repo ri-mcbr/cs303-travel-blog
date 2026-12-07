@@ -11,7 +11,7 @@ export default async function HomePage() {
   });
 
   if (session) {
-    redirect("/dashboard");
+    redirect("/map");
   }
   redirect("/login");
 }

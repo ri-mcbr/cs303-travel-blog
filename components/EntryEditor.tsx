@@ -83,7 +83,7 @@ const StyledEditorOverlay = styled.div`
     }
 
     & textarea {
-        min-height: 120px;
+        height: 1vh;
     }
 
     & ul {

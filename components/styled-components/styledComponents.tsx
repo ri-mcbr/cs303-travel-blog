@@ -4,7 +4,6 @@ import styled from "styled-components";
 
 
 // Header components
-
 export const StyledHeader = styled.header`
     display: flex;
     justify-content: space-between;
@@ -86,6 +85,13 @@ export const StyledAuthCard = styled.section`
 `;
 
 export const StyledHeading = styled.h1`
+    margin: 0;
+    text-align: center;
+    font-size: calc(10px + 0.5vw);
+    font-weight: bold;
+`;
+
+export const StyledHeading2 = styled.h2`
     margin: 0;
     text-align: center;
     font-size: calc(10px + 0.5vw);
@@ -180,7 +186,7 @@ export const StyledAuthLink = styled.a`
 `;
 
 export const StyledBody = styled.div`
-    height: 100vh;
+    height: 100%;
     color: black;
     background: repeating-conic-gradient(from 45deg, #eaf8dd 0% 25%, #ddf4d8 0% 50%);
     background-size: 32px 32px;
@@ -189,31 +195,3 @@ export const StyledBody = styled.div`
 
 
 // Map
-
-export const StyledDashboardContainer = styled.main`
-    margin: 0 auto;
-    padding: 2vw 10%;
-`;
-
-export const StyledDashboardCard = styled.section`
-    padding: 2.5vw;
-    background-color: #ffffffaa;
-    border: 1px solid gray;
-    border-radius: 1vw;
-    box-shadow: 0 0.2vw 0.6vw rgba(0, 0, 0, 0.04);
-`;
-
-export const StyledDashboardHeading = styled.h1`
-    margin: 0;
-    font-size: calc(10px + 0.5vw);
-    font-weight: bolder;
-    color: #111827;
-`;
-
-export const StyledSectionHeading = styled.h2`
-    margin: 2vw 0 0;
-    padding-top: 1.5vw;
-    border-top: 1px solid lightgray;
-    font-size: calc(10px + 0.5vw);
-    font-weight: bolder;
-`;
