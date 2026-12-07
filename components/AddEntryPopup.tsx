@@ -14,7 +14,6 @@ export default function AddEntryPopup({ collections }: AddEntryPopupProps) {
     const [query, setQuery] = useState("");
     const [locationId, setLocationId] = useState("");
 
-    const searchTerm = query.trim().toLowerCase();
     const matchingLocations: any[] = [];
 
     return (
