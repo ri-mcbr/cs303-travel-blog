@@ -3,7 +3,7 @@
 import type { CollectionStateProps } from "@/type/CollectionProps";
 import type { CollectionPanelProps } from "@/type/MapProps.ts";
 
-import AddCollectionPopup from "@/components/AddCollectionPopup";
+//import AddCollectionPopup from "@/components/AddCollectionPopup";
 
 export default function CollectionsVisibilityList({ collections, setCollections }: CollectionPanelProps) {
 
@@ -36,8 +36,9 @@ export default function CollectionsVisibilityList({ collections, setCollections 
     return (
         <>
             <div className="flex flex-row w-full justify-between gap-2 py-2">
+                {/*
                 <h2 className="text-xl">Collections</h2>
-                {/* use popover to make button toggle a popup */}
+                {/* use popover to make button toggle a popup /}
                 <button
                     type="button"
                     popoverTarget="add_collection_popup"
@@ -60,6 +61,7 @@ export default function CollectionsVisibilityList({ collections, setCollections 
                 >
                     <AddCollectionPopup/>
                 </div>
+                */}
             </div>
             { collections.length > 0 ?
                 <>
