@@ -1,41 +1,48 @@
+"use client";
+
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import styled from "styled-components";
 import getEntryPhotos from "@/lib/getEntryPhotos";
+import type { PhotoProps } from "@/type/PhotoProps";
 
-export default function EntryPhotos(entryId: string) {
+const StyledEntryPhotos = styled.div`
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    overflow-x: auto;
 
-    const [photos, setPhotos] = useState(null);
+    & img {
+        height: 90px;
+        width: auto;
+        padding: 4px;
+        border: 1px solid gray;
+    }
+`;
+
+
+export default function EntryPhotos({ entryId }: { entryId: string }) {
+
+    const [photos, setPhotos] = useState<PhotoProps[]>([]);
     const [error, setError] = useState("");
 
     useEffect(() => {
         async function loadPhotos() {
             try {
-                const result = await getEntryPhotos(entryId);
-                setPhotos(result);
+                setPhotos(await getEntryPhotos(entryId));
             } catch {
                 setError("Unable to load photos.");
             }
         }
         loadPhotos();
-    })
+    }, [entryId]);
 
     return (
-        <>
-            <div className="flex flex-row gap-1">
-                {photos.map(photo => (
-                    <div
-                        key={photo.photoId}
-                        className="border p-1"
-                    >
-                        <Image
-                            src={photo.dataUrl}
-                            alt={`Photo ${photo.photoId}`}
-                            height="90"
-                        />
-                        {/*<p className={textClass}>{photo.caption}</p>*/}
-                    </div>
-                ))}
-            </div>
-        </>
-    )
+        <StyledEntryPhotos>
+            {error && <p>{error}</p>}
+            {photos.map((photo, index) => (
+                <Image key={photo.photoId} src={photo.dataUrl} alt={`Photo ${index + 1}`} width={120} height={90} unoptimized/>
+            ))}
+        </StyledEntryPhotos>
+    );
 }

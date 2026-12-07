@@ -99,7 +99,7 @@ export default function TravelMap({ entries, collections }: MapProps) {
                                             }
                                         </div>
                                         {entry.description && <p className={textClass}>{entry.description}</p>}
-                                        {entry.photos && <EntryPhotos entryId={entry._id}/>}
+                                        {entry.photos && entry.photos.length > 0 && <EntryPhotos entryId={entry._id}/>}
                                         <button>View</button>
                                     </div>
                                 ))}
