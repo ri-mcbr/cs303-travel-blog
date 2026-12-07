@@ -30,7 +30,7 @@ export default function MapPageClient({ inputCollections, inputEntries, location
                     <CollectionsVisibilityList collections={collections} setCollections={setCollections}/>
                 </div>
             </div>
-            <div className="flex flex-col flex-1 w-auto bg-rose-500">
+            <div className="flex flex-col flex-1 w-auto bg-white">
                 <MapClient inputEntries={inputEntries} locations={locations} collections={collections}/>
             </div>
         </div>

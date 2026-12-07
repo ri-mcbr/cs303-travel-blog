@@ -23,13 +23,6 @@ export default function CollectionsVisibilityList({ collections, setCollections 
 
     //check if all or no collections are visible
     const noneVisible = collections.every((c) => !c.isVisible);
-    // const allVisible = collections.every((c) => c.isVisible);
-    //
-    // // get list of visible collections
-    // const getVisibleCollectionIds = new Set<string>(
-    //     collections.filter((c) => c.isVisible).map((c) => c._id)
-    // );
-    // const getVisibleCollections = collections.every((c) => c.isVisible);
 
     return (
         <>
@@ -41,7 +34,7 @@ export default function CollectionsVisibilityList({ collections, setCollections 
                 { noneVisible ? "Show all" : "Hide all" }
             </button>
 
-            <div className="flex flex-col gap-2 overflow-y-auto min-h-0 pr-2">
+            <div className="flex flex-col gap-2 overflow-y-auto pr-2">
                 {/* scrolling list */}
                 {collections.map((collection: CollectionStateProps) => (
                     <label key={collection._id} className="flex flex-row gap-2">

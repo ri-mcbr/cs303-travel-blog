@@ -1,4 +1,4 @@
-// Riley
+// written by Riley
 "use client";
 
 import { useState } from "react";
@@ -7,20 +7,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { authClient } from "@/lib/auth-client";
 
-import {
-    StyledAuthContainer,
-    StyledAuthCard,
-    StyledHeading,
-    StyledDescription,
-    StyledForm,
-    StyledFormGroup,
-    StyledLabel,
-    StyledInput,
-    StyledSubmitButton,
-    StyledErrorMessage,
-    StyledFooterText,
-    StyledAuthLink
-} from "@/app/components/styled-components/styledComponents";
+import * as styled from "@/components/styled-components/styledComponents";
 
 // account creation via better-auth & checking issues w usr/pwd
 export default function RegisterPage() {
@@ -65,7 +52,7 @@ export default function RegisterPage() {
                 return;
             }
 
-            router.push("/dashboard");
+            router.push("/map");
             router.refresh();
 
         } catch {
@@ -76,20 +63,20 @@ export default function RegisterPage() {
     }
 
     return (
-        <StyledAuthContainer>
-            <StyledAuthCard>
-                <StyledHeading>
+        <styled.StyledAuthContainer>
+            <styled.StyledAuthCard>
+                <styled.StyledHeading>
                     Create Account
-                </StyledHeading>
-                <StyledDescription>
+                </styled.StyledHeading>
+                <styled.StyledDescription>
                     Start sharing your travel experiences.
-                </StyledDescription>
-                <StyledForm onSubmit={handleSubmit}>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="name">
+                </styled.StyledDescription>
+                <styled.StyledForm onSubmit={handleSubmit}>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="name">
                             Full Name
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="name"
                             type="text"
                             placeholder="Your name"
@@ -98,12 +85,12 @@ export default function RegisterPage() {
                             autoComplete="name"
                             required
                         />
-                    </StyledFormGroup>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="email">
+                    </styled.StyledFormGroup>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="email">
                             Email Address
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="email"
                             type="email"
                             placeholder="you@example.com"
@@ -112,12 +99,12 @@ export default function RegisterPage() {
                             autoComplete="email"
                             required
                         />
-                    </StyledFormGroup>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="password">
+                    </styled.StyledFormGroup>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="password">
                             Password
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="password"
                             type="password"
                             placeholder="At least 8 characters"
@@ -127,12 +114,12 @@ export default function RegisterPage() {
                             minLength={8}
                             required
                         />
-                    </StyledFormGroup>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="confirmPassword">
+                    </styled.StyledFormGroup>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="confirmPassword">
                             Confirm Password
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="confirmPassword"
                             type="password"
                             placeholder="Re-enter your password"
@@ -144,26 +131,26 @@ export default function RegisterPage() {
                             minLength={8}
                             required
                         />
-                    </StyledFormGroup>
+                    </styled.StyledFormGroup>
                     {error && (
-                        <StyledErrorMessage role="alert">
+                        <styled.StyledErrorMessage role="alert">
                             {error}
-                        </StyledErrorMessage>
+                        </styled.StyledErrorMessage>
                     )}
-                    <StyledSubmitButton
+                    <styled.StyledSubmitButton
                         type="submit"
                         disabled={loading}
                     >
                         {loading ? "Creating Account..." : "Create Account"}
-                    </StyledSubmitButton>
-                </StyledForm>
-                <StyledFooterText>
+                    </styled.StyledSubmitButton>
+                </styled.StyledForm>
+                <styled.StyledFooterText>
                     Already have an account?{" "}
-                    <StyledAuthLink as={Link} href="/login">
+                    <styled.StyledAuthLink as={Link} href="/login">
                         Log In
-                    </StyledAuthLink>
-                </StyledFooterText>
-            </StyledAuthCard>
-        </StyledAuthContainer>
+                    </styled.StyledAuthLink>
+                </styled.StyledFooterText>
+            </styled.StyledAuthCard>
+        </styled.StyledAuthContainer>
     );
 }

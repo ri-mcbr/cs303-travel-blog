@@ -1,26 +1,11 @@
-// Riley
+// written by Riley
 "use client";
 
 import React, { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { authClient } from "@/lib/auth-client";
-
-import {
-    StyledAuthContainer,
-    StyledAuthCard,
-    StyledHeading,
-    StyledDescription,
-    StyledForm,
-    StyledFormGroup,
-    StyledLabel,
-    StyledInput,
-    StyledSubmitButton,
-    StyledErrorMessage,
-    StyledFooterText,
-    StyledAuthLink
-} from "@/app/components/styled-components/styledComponents";
-
+import * as styled from "@/components/styled-components/styledComponents";
 
 // login logic using better-auth, and rerouting logic for various circumstances
 
@@ -48,7 +33,7 @@ export default function LoginPage() {
                 return;
             }
 
-            router.push("/dashboard");
+            router.push("/map");
             router.refresh();
 
         } catch {
@@ -59,20 +44,20 @@ export default function LoginPage() {
     }
 
     return (
-        <StyledAuthContainer>
-            <StyledAuthCard>
-                <StyledHeading>
+        <styled.StyledAuthContainer>
+            <styled.StyledAuthCard>
+                <styled.StyledHeading>
                     Welcome Back
-                </StyledHeading>
-                <StyledDescription>
+                </styled.StyledHeading>
+                <styled.StyledDescription>
                     Log in to access your travel blog.
-                </StyledDescription>
-                <StyledForm onSubmit={handleSubmit}>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="email">
+                </styled.StyledDescription>
+                <styled.StyledForm onSubmit={handleSubmit}>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="email">
                             Email Address
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="email"
                             type="email"
                             placeholder="you@example.com"
@@ -81,12 +66,12 @@ export default function LoginPage() {
                             autoComplete="email"
                             required
                         />
-                    </StyledFormGroup>
-                    <StyledFormGroup>
-                        <StyledLabel htmlFor="password">
+                    </styled.StyledFormGroup>
+                    <styled.StyledFormGroup>
+                        <styled.StyledLabel htmlFor="password">
                             Password
-                        </StyledLabel>
-                        <StyledInput
+                        </styled.StyledLabel>
+                        <styled.StyledInput
                             id="password"
                             type="password"
                             placeholder="Enter your password"
@@ -95,26 +80,26 @@ export default function LoginPage() {
                             autoComplete="current-password"
                             required
                         />
-                    </StyledFormGroup>
+                    </styled.StyledFormGroup>
                     {error && (
-                        <StyledErrorMessage role="alert">
+                        <styled.StyledErrorMessage role="alert">
                             {error}
-                        </StyledErrorMessage>
+                        </styled.StyledErrorMessage>
                     )}
-                    <StyledSubmitButton
+                    <styled.StyledSubmitButton
                         type="submit"
                         disabled={loading}
                     >
                         {loading ? "Logging In..." : "Log In"}
-                    </StyledSubmitButton>
-                </StyledForm>
-                <StyledFooterText>
+                    </styled.StyledSubmitButton>
+                </styled.StyledForm>
+                <styled.StyledFooterText>
                     Don&apos;t have an account?{" "}
-                    <StyledAuthLink as={Link} href="/register">
+                    <styled.StyledAuthLink as={Link} href="/register">
                         Register
-                    </StyledAuthLink>
-                </StyledFooterText>
-            </StyledAuthCard>
-        </StyledAuthContainer>
+                    </styled.StyledAuthLink>
+                </styled.StyledFooterText>
+            </styled.StyledAuthCard>
+        </styled.StyledAuthContainer>
     );
 }

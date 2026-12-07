@@ -1,18 +1,11 @@
-//Riley
+// written by Riley
 "use client";
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { authClient } from "@/lib/auth-client";
 
-import {
-    StyledHeader,
-    StyledLogo,
-    StyledNav,
-    StyledNavLink,
-    StyledSignOutButton,
-    StyledUserName
-} from "@/app/components/styled-components/styledComponents";
+import * as styled from "../components/styled-components/styledComponents";
 
 export default function Header() {
 
@@ -29,45 +22,45 @@ export default function Header() {
     }
 
     return (
-        <StyledHeader>
-            <StyledLogo as={Link} href="/">
+        <styled.StyledHeader>
+            <styled.StyledLogo as={Link} href="/map">
                 Travel Blog
-            </StyledLogo>
-            <StyledNav>
+            </styled.StyledLogo>
+            <styled.StyledNav>
                 {/*ternary for navabr's displayed contents*/}
                 {!isPending && (
                     session ? (
                         <>
-                            <StyledNavLink as={Link} href="/dashboard">
-                                Dashboard
-                            </StyledNavLink>
+                            <styled.StyledNavLink as={Link} href="/map">
+                                Map
+                            </styled.StyledNavLink>
                             {/* Added by Teague */}
-                            <StyledNavLink as={Link} href="/entries">
+                            <styled.StyledNavLink as={Link} href="/entries">
                                 Entries
-                            </StyledNavLink>
-                            <StyledUserName>
+                            </styled.StyledNavLink>
+                            <styled.StyledUserName>
                                 {session.user.name}
-                            </StyledUserName>
-                            <StyledSignOutButton
+                            </styled.StyledUserName>
+                            <styled.StyledSignOutButton
                                 type="button"
                                 onClick={handleSignOut}
                             >
                                 Sign Out
-                            </StyledSignOutButton>
+                            </styled.StyledSignOutButton>
                         </>
                     ) : (
                         <>
-                            <StyledNavLink as={Link} href="/login">
+                            <styled.StyledNavLink as={Link} href="/login">
                                 Login
-                            </StyledNavLink>
+                            </styled.StyledNavLink>
 
-                            <StyledNavLink as={Link} href="/register">
+                            <styled.StyledNavLink as={Link} href="/register">
                                 Register
-                            </StyledNavLink>
+                            </styled.StyledNavLink>
                         </>
                     )
                 )}
-            </StyledNav>
-        </StyledHeader>
+            </styled.StyledNav>
+        </styled.StyledHeader>
     );
 }

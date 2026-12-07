@@ -12,6 +12,7 @@ export type MapPageClientProps = {
     inputCollections: CollectionProps[];
     inputEntries: EntryProps[];
     locations: LocationProps[];
+    userName: string;
 }
 
 export type MapProps = {

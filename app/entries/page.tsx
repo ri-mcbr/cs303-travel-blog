@@ -8,6 +8,7 @@ import getAllLocations from "@/lib/getAllLocations";
 import getAllCollections from "@/lib/getAllCollections";
 import EntrySearchForm from "@/components/EntrySearchForm";
 import EntriesList from "@/components/EntriesList";
+import CollectionManager from "@/components/CollectionManager";
 import type { EntryPropsFull } from "@/type/EntryProps";
 
 export const metadata = {
@@ -17,7 +18,6 @@ export const metadata = {
 const StyledEntriesPage = styled.main`
     width: 100%;
     max-width: 900px;
-    min-height: 85vh;
     margin: 0 auto;
     padding: 3vw 2vw;
 
@@ -68,6 +68,13 @@ export default async function EntriesPage({ searchParams }: { searchParams: Prom
     return (
         <StyledEntriesPage>
             <h1>My Entries</h1>
+
+            {/* **& BEGIN: Collection management */}
+            <h2>My Collections</h2>
+            <CollectionManager collections={collections} />
+            {/* **& END: Collection management */}
+
+            <h2>My Posts</h2>
             <EntrySearchForm search={search} date={date}/>
             <EntriesList entries={shownEntries} collections={collections}/>
         </StyledEntriesPage>

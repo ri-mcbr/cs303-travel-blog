@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import React from "react";
 import "./globals.css";
 
-import Header from "./components/Header";
+import Header from "../components/Header";
 
-import {
-    StyledBody
-} from "@/app/components/styled-components/styledComponents";
+import * as styled from "../components/styled-components/styledComponents";
 
 
 export const metadata: Metadata = {
@@ -22,10 +20,10 @@ export default function RootLayout({children}: Readonly<{ children: React.ReactN
     return (
         <html lang="en">
             <body>
-                <StyledBody>
+                <styled.StyledBody>
                     <Header />
                     {children}
-                </StyledBody>
+                </styled.StyledBody>
             </body>
         </html>
     );
