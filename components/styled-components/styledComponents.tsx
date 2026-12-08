@@ -70,6 +70,7 @@ export const StyledUserName = styled.span`
 
 export const StyledAuthContainer = styled.main`
     display: flex;
+    flex: 1;
     justify-content: center;
     align-items: center;
     padding: 2vw 20%;
@@ -186,11 +187,18 @@ export const StyledAuthLink = styled.a`
 `;
 
 export const StyledBody = styled.div`
-    height: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    flex: 1;
+
     color: black;
-    background: repeating-conic-gradient(from 45deg, #eaf8dd 0% 25%, #ddf4d8 0% 50%);
+    background: repeating-conic-gradient(
+            from 45deg,
+            #eaf8dd 0% 25%,
+            #ddf4d8 0% 50%
+    );
     background-size: 32px 32px;
-    background-color: #d7e3ca;
 `;
 
 // General layout
