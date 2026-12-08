@@ -1,13 +1,12 @@
 // written by Chasen
 
-"use client"
+"use client";
 
 import { useState } from "react";
 
 import type { AddEntryPopupProps } from "@/type/PopupProps";
 
-const textStyle = "text-neutral-900";
-const inputStyle = "block w-full rounded border";
+import * as styled from "@/components/styled-components/styledComponents";
 
 export default function AddEntryPopup({ collections }: AddEntryPopupProps) {
 
@@ -17,78 +16,99 @@ export default function AddEntryPopup({ collections }: AddEntryPopupProps) {
     const matchingLocations: any[] = [];
 
     return (
-        <form
-            //onSubmit={() => createNewEntry()}
-            className="flex flex-col w-lg rounded-sm bg-taupe-100 border-2 border-taupe-400 gap-2 p-2"
+        <styled.StyledPopupForm
+            // onSubmit={() => createNewEntry()}
         >
-            <p className="text-sm text-mauve-500">Create new entry</p>
+            <styled.StyledHeading2>
+                Create new entry
+            </styled.StyledHeading2>
 
-            <label className={textStyle}>
+            <styled.StyledFieldLabel>
                 Search locations
-                <input
+
+                <styled.StyledFieldInput
                     required
                     type="text"
                     value={query}
                     onChange={(e) => {
-                        setQuery(e.target.value)
+                        setQuery(e.target.value);
                         setLocationId("");
                     }}
                     placeholder="Search for Boston, New York..."
-                    className={inputStyle}/>
-            </label>
+                />
+            </styled.StyledFieldLabel>
 
-            {/* Use select and option to select an option from a list */}
-            <label className={textStyle}>
+            <styled.StyledFieldLabel>
                 Location
-                <select
+
+                <styled.StyledFieldSelect
                     required
                     value={locationId}
-                    onChange={(e) => {setLocationId(e.target.value)}}
-                    className={inputStyle}
+                    onChange={(e) => {
+                        setLocationId(e.target.value);
+                    }}
                 >
                     <option value="">
-                        {matchingLocations.length > 0 ? "Select a location" : "No matching locations"}
+                        {matchingLocations.length > 0
+                            ? "Select a location"
+                            : "No matching locations"}
                     </option>
+
                     {matchingLocations.map((location) => (
-                        <option key={location._id} value={location._id}>
+                        <option
+                            key={location._id}
+                            value={location._id}
+                        >
                             {location.placeName}
                         </option>
                     ))}
-                </select>
-            </label>
+                </styled.StyledFieldSelect>
+            </styled.StyledFieldLabel>
 
-            <div className="flex flex-row justify-between">
-
-                <label className={textStyle}>
+            <styled.StyledPopupRow>
+                <styled.StyledFieldLabel>
                     Date
-                    <input type="date" name="visitDate" className={inputStyle}/>
-                </label>
 
-                <label className={textStyle}>
+                    <styled.StyledFieldInput
+                        type="date"
+                        name="visitDate"
+                    />
+                </styled.StyledFieldLabel>
+
+                <styled.StyledFieldLabel>
                     Collection
-                    <select name="collectionId" className={inputStyle}>
+
+                    <styled.StyledFieldSelect name="collectionId">
                         <option value="">No collection</option>
+
                         {collections.map((collection) => (
-                            <option key={collection._id} value={collection._id}>{collection.name}</option>
+                            <option
+                                key={collection._id}
+                                value={collection._id}
+                            >
+                                {collection.name}
+                            </option>
                         ))}
-                    </select>
-                </label>
+                    </styled.StyledFieldSelect>
+                </styled.StyledFieldLabel>
+            </styled.StyledPopupRow>
 
-            </div>
-
-            <label className={textStyle}>
+            <styled.StyledFieldLabel>
                 Description
-                <textarea name="description" rows={3} className={inputStyle}/>
-            </label>
 
-            <button
+                <styled.StyledFieldTextarea
+                    name="description"
+                    rows={3}
+                />
+            </styled.StyledFieldLabel>
+
+            <styled.StyledButton
                 type="submit"
                 disabled={!locationId}
-                className="rounded-sm bg-mauve-500 hover:bg-mauve-400 text-taupe-100 px-2 cursor-pointer"
             >
                 Save
-            </button>
+            </styled.StyledButton>
 
-        </form>
-    )
+        </styled.StyledPopupForm>
+    );
 }

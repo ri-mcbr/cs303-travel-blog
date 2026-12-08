@@ -3,90 +3,19 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
-import styled from "styled-components";
+
 import CollectionEditor from "@/components/CollectionEditor";
 import deleteCollection from "@/lib/deleteCollection";
+
 import type { CollectionProps } from "@/type/CollectionProps";
 
-const StyledManager = styled.section`
-    display: flex;
-    flex-direction: column;
-    gap: 1.5vw;
-    font-size: calc(10px + 0.5vw);
-`;
+import * as styled from "@/components/styled-components/styledComponents";
 
-const StyledButton = styled.button`
-    align-self: flex-start;
-    padding: calc(6px + 0.3vw) calc(12px + 0.5vw);
-    border: none;
-    border-radius: 0.5vw;
-    background-color: #111827;
-    color: white;
-    font-size: calc(10px + 0.5vw);
-    cursor: pointer;
-
-    &:hover {
-        background-color: teal;
-    }
-
-    &:disabled {
-        cursor: not-allowed;
-        opacity: 0.5;
-    }
-`;
-
-const StyledCollection = styled.div`
-    display: flex;
-    flex-direction: column;
-    gap: calc(4px + 0.3vw);
-    padding: calc(12px + 1vw);
-    background-color: white;
-    border: 1px solid gray;
-    border-radius: 1vw;
-
-    & h2 {
-        font-size: calc(14px + 0.6vw);
-        color: #111827;
-    }
-
-    & p {
-        color: darkslategray;
-    }
-`;
-
-const StyledActions = styled.div`
-    display: flex;
-    flex-wrap: wrap;
-    gap: calc(6px + 0.5vw);
-
-    & button {
-        padding: calc(5px + 0.3vw) calc(10px + 0.5vw);
-        border: none;
-        border-radius: 0.5vw;
-        background-color: #111827;
-        color: white;
-        cursor: pointer;
-
-        &:hover {
-            background-color: teal;
-        }
-
-        &:disabled {
-            cursor: not-allowed;
-            opacity: 0.5;
-        }
-    }
-
-    & button:last-child {
-        background-color: #991b1b;
-
-        &:hover {
-            background-color: #b91c1c;
-        }
-    }
-`;
-
-export default function CollectionManager({ collections }: { collections: CollectionProps[] }) {
+export default function CollectionManager({
+                                              collections
+                                          }: {
+    collections: CollectionProps[]
+}) {
 
     const router = useRouter();
 
@@ -102,6 +31,7 @@ export default function CollectionManager({ collections }: { collections: Collec
     }
 
     async function handleDelete(collection: CollectionProps) {
+
         const confirmed = window.confirm(
             `Delete "${collection.name}"? Its entries will be kept but moved to "No collection".`
         );
@@ -114,6 +44,7 @@ export default function CollectionManager({ collections }: { collections: Collec
         setDeletingId(collection._id);
 
         try {
+
             const message = await deleteCollection(collection._id);
 
             if (message !== "") {
@@ -122,39 +53,57 @@ export default function CollectionManager({ collections }: { collections: Collec
             }
 
             router.refresh();
+
         } catch (err) {
+
             console.error(err);
             setError("Something went wrong, please try again");
+
         } finally {
+
             setDeletingId("");
+
         }
     }
 
     return (
-        <StyledManager>
-            <StyledButton
+        <styled.StyledSection>
+
+            <styled.StyledButton
                 type="button"
                 onClick={() => setCreating(true)}
             >
                 + New collection
-            </StyledButton>
+            </styled.StyledButton>
 
             {error !== "" ? (
-                <p role="alert" style={{ color: "red" }}>{error}</p>
+                <styled.StyledFormError role="alert">
+                    {error}
+                </styled.StyledFormError>
             ) : null}
 
             {collections.length === 0 ? (
-                <p>No collections yet. Create one to organize your entries.</p>
+
+                <styled.StyledEmptyMessage>
+                    No collections yet. Create one to organize your entries.
+                </styled.StyledEmptyMessage>
+
             ) : (
+
                 collections.map((collection) => (
-                    <StyledCollection key={collection._id}>
-                        <div className="flex flex-row items-center gap-2">
-                            <span
-                                className="w-4 h-4 rounded-full border border-gray-400 shrink-0"
-                                style={{ backgroundColor: collection.color }}
+                    <styled.StyledCard key={collection._id}>
+
+                        <styled.StyledCollectionHeading>
+
+                            <styled.StyledCollectionColor
+                                style={{
+                                    backgroundColor: collection.color
+                                }}
                             />
+
                             <h2>{collection.name}</h2>
-                        </div>
+
+                        </styled.StyledCollectionHeading>
 
                         {collection.description !== "" ? (
                             <p>{collection.description}</p>
@@ -162,24 +111,30 @@ export default function CollectionManager({ collections }: { collections: Collec
                             <p>No description</p>
                         )}
 
-                        <StyledActions>
-                            <button
+                        <styled.StyledCollectionActions>
+
+                            <styled.StyledButton
                                 type="button"
                                 onClick={() => setEditingCollection(collection)}
                             >
                                 Edit
-                            </button>
+                            </styled.StyledButton>
 
-                            <button
+                            <styled.StyledDangerButton
                                 type="button"
                                 onClick={() => handleDelete(collection)}
                                 disabled={deletingId === collection._id}
                             >
-                                {deletingId === collection._id ? "Deleting..." : "Delete"}
-                            </button>
-                        </StyledActions>
-                    </StyledCollection>
+                                {deletingId === collection._id
+                                    ? "Deleting..."
+                                    : "Delete"}
+                            </styled.StyledDangerButton>
+
+                        </styled.StyledCollectionActions>
+
+                    </styled.StyledCard>
                 ))
+
             )}
 
             {creating ? (
@@ -192,6 +147,7 @@ export default function CollectionManager({ collections }: { collections: Collec
                     onClose={closeEditor}
                 />
             ) : null}
-        </StyledManager>
+
+        </styled.StyledSection>
     );
 }

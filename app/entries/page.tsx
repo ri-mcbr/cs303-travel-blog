@@ -11,6 +11,8 @@ import EntriesList from "@/components/EntriesList";
 import CollectionManager from "@/components/CollectionManager";
 import type { EntryPropsFull } from "@/type/EntryProps";
 
+import * as shared from "@/components/styled-components/styledComponents";
+
 export const metadata = {
     title: "Entries"
 };
@@ -20,22 +22,26 @@ const StyledEntriesPage = styled.main`
     max-width: 900px;
     margin: 0 auto;
     padding: 3vw 2vw;
-
-    & h1 {
-        margin-bottom: 1.5vw;
-        font-size: calc(18px + 1vw);
-        color: #111827;
-    }
 `;
 
-export default async function EntriesPage({ searchParams }: { searchParams: Promise<{ search?: string, date?: string }> }) {
-    // send signed out visitors to login page 
+export default async function EntriesPage({
+                                              searchParams
+                                          }: {
+    searchParams: Promise<{
+        search?: string;
+        date?: string;
+    }>;
+}) {
+
+    // send signed out visitors to login page
     const userId = await getUserId();
+
     if (!userId) {
         redirect("/login");
     }
 
     const { search, date } = await searchParams;
+
     const entries = await getAllEntries();
     const locations = await getAllLocations();
     const collections = await getAllCollections();
@@ -43,18 +49,29 @@ export default async function EntriesPage({ searchParams }: { searchParams: Prom
     // give each entry its place name and coordinates,
     // only keep the entries that match the search
     const shownEntries: EntryPropsFull[] = [];
+
     for (const entry of entries) {
-        const location = locations.find((l) => l._id === entry.locationId);
+
+        const location = locations.find(
+            (l) => l._id === entry.locationId
+        );
+
         if (!location) {
             continue;
         }
 
         // ignores upper/lower case
-        if (search && !location.placeName.toLowerCase().includes(search.toLowerCase())) {
+        if (
+            search &&
+            !location.placeName.toLowerCase().includes(search.toLowerCase())
+        ) {
             continue;
         }
 
-        if (date && (entry.visitDate === null || !entry.visitDate.startsWith(date))) {
+        if (
+            date &&
+            (entry.visitDate === null || !entry.visitDate.startsWith(date))
+        ) {
             continue;
         }
 
@@ -63,18 +80,37 @@ export default async function EntriesPage({ searchParams }: { searchParams: Prom
             placeName: location.placeName,
             coordinates: location.coordinates,
         });
+
     }
 
     return (
         <StyledEntriesPage>
-            <h1>My Entries</h1>
+
+            <shared.StyledPageHeading>
+                My Entries
+            </shared.StyledPageHeading>
+
             {/* Riley: collection management */}
-            <h2>Collections</h2>
+            <shared.StyledSectionHeading>
+                Collections
+            </shared.StyledSectionHeading>
+
             <CollectionManager collections={collections} />
-            {/**/}
-            <h2>My Posts</h2>
-            <EntrySearchForm search={search} date={date}/>
-            <EntriesList entries={shownEntries} collections={collections}/>
+
+            <shared.StyledSectionHeading>
+                My Posts
+            </shared.StyledSectionHeading>
+
+            <EntrySearchForm
+                search={search}
+                date={date}
+            />
+
+            <EntriesList
+                entries={shownEntries}
+                collections={collections}
+            />
+
         </StyledEntriesPage>
     );
 }
