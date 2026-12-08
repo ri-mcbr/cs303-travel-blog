@@ -1,6 +1,7 @@
 // written by Chasen
 
 import type { LocationProps } from "@/type/LocationProps";
+import type { PhotoRef } from "@/type/PhotoProps";
 
 export type EntryProps = {
     _id: string,
@@ -8,12 +9,7 @@ export type EntryProps = {
     locationId: string,
     visitDate: string | null,
     description?: string,
-    photos?: {
-        photoId: string,
-        storageKey: string,
-        order: number,
-        caption: string | null,
-    }[],
+    photos?: PhotoRef[],
     collectionId: string | null,
     createdAt: string,
     updatedAt: string,

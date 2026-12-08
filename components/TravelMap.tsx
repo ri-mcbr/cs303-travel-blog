@@ -7,6 +7,7 @@ import { CircleMarker, MapContainer, Popup, TileLayer } from "react-leaflet";
 import type { MapProps } from "@/type/MapProps";
 import type { EntryPropsFull } from "@/type/EntryProps";
 import type { CollectionStateProps } from "@/type/CollectionProps";
+import EntryPhotos from "@/components/EntryPhotos";
 
 const textClass = "text-neutral-900 m-0! p-0!";
 const greyText = "text-mauve-400 m-0! p-0!";
@@ -36,6 +37,8 @@ export default function TravelMap({ entries, collections }: MapProps) {
             location.push(entry);
         }
     }
+
+
 
     return (
         <MapContainer
@@ -96,17 +99,7 @@ export default function TravelMap({ entries, collections }: MapProps) {
                                             }
                                         </div>
                                         {entry.description && <p className={textClass}>{entry.description}</p>}
-                                        {entry.photos && <div className="flex flex-row gap-1">
-                                            {entry.photos.map(photo => (
-                                                <div
-                                                    key={photo.photoId}
-                                                    className="border p-1"
-                                                >
-                                                    <img/>
-                                                    <p className={textClass}>{photo.caption}</p>
-                                                </div>
-                                            ))}
-                                        </div>}
+                                        {entry.photos && entry.photos.length > 0 && <EntryPhotos entryId={entry._id}/>}
                                         <button>View</button>
                                     </div>
                                 ))}

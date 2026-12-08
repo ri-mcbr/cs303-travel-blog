@@ -45,3 +45,6 @@ next-env.d.ts
 
 # backup
 .next.backup.1796407976/
+
+# misc
+components/AddEntryPopup.tsx
