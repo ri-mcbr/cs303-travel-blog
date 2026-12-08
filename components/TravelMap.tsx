@@ -107,9 +107,9 @@ export default function TravelMap({
                         >
 
                             <Popup
-                                maxWidth={320}
-                                maxHeight={540}
                                 className="[&_.leaflet-popup-content]:mx-3! [&_.leaflet-popup-content]:my-2!"
+                                maxWidth={300}
+                                maxHeight={400}
                             >
 
                                 <styled.StyledMapPopup>
@@ -127,7 +127,7 @@ export default function TravelMap({
 
                                     </styled.StyledMapPopupHeader>
 
-                                    <div>
+                                    <styled.StyledMapPopupEntries>
 
                                         {/* list of entries within pin popup */}
 
@@ -161,15 +161,17 @@ export default function TravelMap({
                                                     <EntryPhotos entryId={entry._id} />
                                                 )}
 
+                                                {/*
                                                 <button type="button">
                                                     View
                                                 </button>
+                                                */}
 
                                             </styled.StyledMapPopupEntry>
 
                                         ))}
 
-                                    </div>
+                                    </styled.StyledMapPopupEntries>
 
                                 </styled.StyledMapPopup>
 

@@ -20,8 +20,9 @@ export const metadata = {
 const StyledEntriesPage = styled.main`
     width: 100%;
     max-width: 900px;
-    margin: 0 auto;
+    margin: 3vw auto;
     padding: 3vw 2vw;
+    overflow-y: auto;
 `;
 
 export default async function EntriesPage({

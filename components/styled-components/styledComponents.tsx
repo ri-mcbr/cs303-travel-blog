@@ -59,6 +59,9 @@ export const StyledSignOutButton = styled.button`
 export const StyledUserName = styled.span`
     color: lightslategray;
     font-size: calc(10px + 0.5vw);
+    width: auto;
+    text-wrap: nowrap;
+    margin: 1vw;
 
     @media (max-width: 600px) {
         display: none;
@@ -187,6 +190,21 @@ export const StyledAuthLink = styled.a`
 `;
 
 export const StyledBody = styled.div`
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    flex: 1;
+
+    color: black;
+    background: repeating-conic-gradient(
+            from 45deg,
+            #eaf8dd 0% 25%,
+            #ddf4d8 0% 50%
+    );
+    background-size: 32px 32px;
+`;
+
+export const StyledMapBody = styled.div`
     display: flex;
     flex-direction: column;
     height: 100vh;
@@ -735,13 +753,13 @@ export const StyledMapPopup = styled.div`
 	color: darkslategray;
 	font-size: calc(10px + 0.5vw);
 
-	& h2 {
+	&& h2 {
 		margin: 0;
 		font-size: calc(14px + 0.6vw);
 		color: darkslategray;
 	}
 
-	& p {
+	&& p {
 		margin: 0;
 		color: darkslategray;
 	}
@@ -767,6 +785,13 @@ export const StyledMapPopupHeader = styled.div`
 	padding-bottom: 1vw;
 	border-bottom: 1px solid #e5e7eb;
 `;
+
+export const StyledMapPopupEntries = styled.div`
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    overflow-y: auto;
+`
 
 export const StyledMapPopupEntry = styled.div`
 	display: flex;
@@ -806,7 +831,6 @@ export const StyledMapSidebar = styled.aside`
 	flex-direction: column;
 	gap: 1vw;
 	flex: 1;
-	height: 90vh;
 	max-width: 25%;
 	padding: 1.5vw;
 	background-color: #ffffffaa;
@@ -814,10 +838,12 @@ export const StyledMapSidebar = styled.aside`
 	box-shadow: 0 0.2vw 0.6vw rgba(0, 0, 0, 0.08);
 
 	@media screen and (max-width: 600px) {
-		height: auto;
+        flex: none;
+		max-height: 30vw;
 		max-width: 100%;
 		border-right: none;
 		border-bottom: 2px solid darkslategray;
+        overflow-y: auto;
 	}
 `;
 
