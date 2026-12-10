@@ -1,4 +1,5 @@
 // written by Teague
+// plain HTML form that loads /entries?search=...&date=..., Entries page does the filtering
 import Link from "next/link";
 
 import * as styled from "@/components/styled-components/styledComponents";

@@ -1,5 +1,8 @@
-
+// by Teague and Chasen
 "use client";
+
+// shows an entry's photos inside its map popup.
+// popup content only after pin is clicked so photos only load opened popups
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
@@ -19,6 +22,7 @@ export default function EntryPhotos({
     const [photos, setPhotos] = useState<PhotoProps[]>([]);
     const [error, setError] = useState("");
 
+    // only runs again if the entry changes
     useEffect(() => {
 
         async function loadPhotos() {
