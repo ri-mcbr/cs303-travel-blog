@@ -376,8 +376,9 @@ export default function EntryEditor({
 
                     </select>
 
+                    {/* actual file box is hidden, this label opens it and says "Add more" after photos are added */}
                     <label htmlFor="photos">
-                        Photos (3 MB max each)
+                        {keptPhotos.length + newPhotos.length > 0 ? "Add more photos" : "Choose photos"} (3 MB max each)
                     </label>
 
                     <input

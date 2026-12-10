@@ -456,8 +456,22 @@ export const StyledEditorOverlay = styled.div`
 		cursor: pointer;
 	}
 
+	/* the real file box is hidden, its label is styled as the button instead */
 	& input[type="file"] {
-		background-color: white;
+		display: none;
+	}
+
+	& label[for="photos"] {
+		align-self: flex-start;
+		padding: calc(6px + 0.3vw) calc(12px + 0.5vw);
+		border-radius: 0.5vw;
+		background-color: darkslategray;
+		color: white;
+		cursor: pointer;
+
+		&:hover {
+			background-color: teal;
+		}
 	}
 
 	& textarea {
